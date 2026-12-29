@@ -20,6 +20,6 @@ if(form&&list&&status){
  const species=el('p',[r.species?.common,r.species?.scientific,r.species?.confidence].filter(Boolean).join(' · '));card.append(species,el('p',r.notes||''));
  const details=document.createElement('details'),summary=el('summary','Observation details'),body=el('p',[r.date_certainty,r.location_precision,r.sex_notes,r.count?.estimate!=null?'Count estimate: '+r.count.estimate:null,r.count?.precision].filter(Boolean).join(' · '));details.append(summary,body);card.append(details);list.append(card);
  }if(!visible.length)list.textContent='No matching sightings; try broader wording.';}
- form.addEventListener('submit',e=>{e.preventDefault();render()});form.addEventListener('reset',()=>queueMicrotask(render));
+ form.addEventListener('submit',e=>{e.preventDefault();render()});form.addEventListener('reset',()=>setTimeout(render,0));
  try{const response=await fetch('./data/sightings.json',{cache:'no-cache'});if(!response.ok)throw Error('Gallery data unavailable.');data=await response.json();if(!Array.isArray(data))throw Error('Invalid gallery data.');render();const id=location.hash.slice(1);if(/^GB-[0-9]{4}$/.test(id))document.getElementById(id)?.scrollIntoView();}catch{status.textContent='The local gallery is temporarily unavailable. Please try again later.';}
 }
