@@ -1,0 +1,129 @@
+[
+  {
+    "id": "GB-0001",
+    "title": "The Hoodies Are Back!",
+    "observed_on": "2026-11-29",
+    "date_certainty": "assumed from submission date; confirm capture date",
+    "locality": "Victoria-area rocky shoreline, British Columbia, Canada",
+    "coordinates": null,
+    "location_precision": "unconfirmed",
+    "species": {
+      "common": "Hooded Merganser",
+      "scientific": "Lophodytes cucullatus",
+      "confidence": "high visual confidence; not independently expert verified"
+    },
+    "count": {
+      "estimate": 14,
+      "precision": "approximate, some overlap or edge truncation"
+    },
+    "sex_notes": "Several adult males identifiable by white crests; brown-crested birds likely females; individual sex not assigned",
+    "image": "assets/sighting-0001.jpg",
+    "observer": "Daniel",
+    "individual_ids": [],
+    "notes": "Flock on calm water near rocky islets; first Goosebook record. Photographer reports not seeing them for a long time.",
+    "source": "user-supplied photograph",
+    "privacy": "generalized location until approved"
+  },
+  {
+    "observer": "Daniel",
+    "coordinates": null,
+    "individual_ids": [],
+    "source": "user-supplied media",
+    "privacy": "generalized location; exact location not published",
+    "sex_notes": "Unknown",
+    "count": {
+      "estimate": null,
+      "precision": "unknown"
+    },
+    "id": "GB-0002",
+    "title": "Mushrooms around a tree",
+    "observed_on": null,
+    "date_certainty": "unknown; original capture metadata unavailable",
+    "locality": null,
+    "location_precision": "unknown",
+    "species": {
+      "common": "Unidentified fungi",
+      "scientific": null,
+      "confidence": "species unconfirmed"
+    },
+    "category": "Fungi",
+    "tags": [
+      "mushrooms",
+      "fungus",
+      "fungi",
+      "tree"
+    ],
+    "image": "assets/sighting-0002-a.jpeg",
+    "images": [
+      "assets/sighting-0002-a.jpeg",
+      "assets/sighting-0002-b.jpeg",
+      "assets/sighting-0002-c.jpeg"
+    ],
+    "notes": "Three views of clustered mushrooms near a tree. Species and edibility are not established."
+  },
+  {
+    "observer": "Daniel",
+    "coordinates": null,
+    "individual_ids": [],
+    "source": "user-supplied media",
+    "privacy": "generalized location; exact location not published",
+    "sex_notes": "Unknown",
+    "count": {
+      "estimate": null,
+      "precision": "unknown"
+    },
+    "id": "GB-0003",
+    "title": "Waterbirds on the coast",
+    "observed_on": null,
+    "date_certainty": "unknown; original capture metadata unavailable",
+    "locality": null,
+    "location_precision": "unknown",
+    "species": {
+      "common": "Coastal waterbirds",
+      "scientific": null,
+      "confidence": "species unconfirmed; possible mergansers"
+    },
+    "category": "Birds",
+    "tags": [
+      "birds",
+      "waterbirds",
+      "ducks",
+      "possible merganser"
+    ],
+    "image": "assets/sighting-0003.jpeg",
+    "images": [
+      "assets/sighting-0003.jpeg"
+    ],
+    "notes": "A flock of coastal waterbirds; identification remains tentative."
+  },
+  {
+    "observer": "Daniel",
+    "coordinates": null,
+    "individual_ids": [],
+    "source": "user-supplied media",
+    "privacy": "generalized location; exact location not published",
+    "sex_notes": "Unknown",
+    "count": {
+      "estimate": null,
+      "precision": "unknown"
+    },
+    "id": "GB-0004",
+    "title": "Wildlife video",
+    "observed_on": "2026-12-09",
+    "date_certainty": "verified original QuickTime capture metadata",
+    "locality": "Victoria, British Columbia, Canada",
+    "location_precision": "city; original GPS withheld from public record",
+    "species": {
+      "common": "Unidentified wildlife",
+      "scientific": null,
+      "confidence": "not yet identified"
+    },
+    "category": "Wildlife",
+    "tags": [
+      "video",
+      "wildlife"
+    ],
+    "video": "assets/sighting-0004.mp4",
+    "notes": "Original capture date and city verified from video metadata; duration 68 seconds."
+  }
+]
