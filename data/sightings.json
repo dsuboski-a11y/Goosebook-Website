@@ -1,5 +1,55 @@
 [
   {
+    "id": "GB-0006",
+    "title": "Harbour in silver and gold",
+    "observed_on": null,
+    "received_on": "2027-01-01",
+    "date_certainty": "Submitted January 1, 2027; capture date absent.",
+    "locality": "Victoria-area harbour shoreline, BC",
+    "coordinates": null,
+    "location_precision": "Broad context only; exact capture location unverified.",
+    "species": {
+      "common": "Coastal habitat",
+      "scientific": null,
+      "confidence": "No wildlife species identified in these landscape images."
+    },
+    "category": "Wildlife",
+    "tags": [
+      "habitat",
+      "harbour",
+      "shoreline",
+      "landscape",
+      "winter light",
+      "New Year",
+      "photo series",
+      "GB-0005 context"
+    ],
+    "count": {
+      "estimate": null,
+      "precision": "No wildlife count established."
+    },
+    "sex_notes": "Unknown",
+    "individual_ids": [],
+    "image": "assets/sighting-0006-a.jpg",
+    "images": [
+      "assets/sighting-0006-a.jpg",
+      "assets/sighting-0006-b.jpg"
+    ],
+    "series": [
+      {
+        "path": "assets/sighting-0006-a.jpg",
+        "caption": "A ribbon of sunlight across the harbour."
+      },
+      {
+        "path": "assets/sighting-0006-b.jpg",
+        "caption": "The sky puts on an encore."
+      }
+    ],
+    "notes": "Goosebook field note: The harbour has its own winter light show: one ribbon of sunlight, two moments worth keeping. A habitat view helps us recognize what changes on our next visit. Related shoreline context for GB-0005; no wildlife count, safety assessment or community intervention established.",
+    "source": "Owner-submitted photographs, resized for public display.",
+    "privacy": "Broad location, no original metadata or precise coordinates."
+  },
+  {
     "id": "GB-0005",
     "title": "Harbour committee: four frames, one encounter",
     "observed_on": null,
