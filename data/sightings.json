@@ -1,5 +1,64 @@
 [
   {
+    "id": "GB-0005",
+    "title": "Harbour committee: four frames, one encounter",
+    "observed_on": null,
+    "received_on": "2027-01-01",
+    "date_certainty": "Submitted January 1, 2027; exact capture date not present in source files.",
+    "locality": "Victoria-area harbour shoreline, BC",
+    "coordinates": null,
+    "location_precision": "Broad context only; exact photo location unverified.",
+    "species": {
+      "common": "Canada goose (tentative)",
+      "scientific": "Branta canadensis",
+      "confidence": "Likely Canada geese; not expert verified."
+    },
+    "category": "Birds",
+    "tags": [
+      "goose",
+      "geese",
+      "harbour",
+      "shoreline",
+      "New Year",
+      "photo series",
+      "wildlife safety baseline"
+    ],
+    "count": {
+      "estimate": 4,
+      "precision": "At least four visible in widest frame; overlapping views of one encounter, not separate counts."
+    },
+    "sex_notes": "Unknown",
+    "individual_ids": [],
+    "image": "assets/sighting-0005-b.jpg",
+    "images": [
+      "assets/sighting-0005-b.jpg",
+      "assets/sighting-0005-a.jpg",
+      "assets/sighting-0005-c.jpg",
+      "assets/sighting-0005-d.jpg"
+    ],
+    "series": [
+      {
+        "path": "assets/sighting-0005-b.jpg",
+        "caption": "The quiet committee. Agenda: admire the harbour."
+      },
+      {
+        "path": "assets/sighting-0005-a.jpg",
+        "caption": "Roll call: the wider shoreline crew."
+      },
+      {
+        "path": "assets/sighting-0005-c.jpg",
+        "caption": "A meeting with a view."
+      },
+      {
+        "path": "assets/sighting-0005-d.jpg",
+        "caption": "One small step into the new year."
+      }
+    ],
+    "notes": "Goosebook field note: Four views, one quiet shoreline encounter. The geese have the best seats in the harbour: rocks, silver water and a sky full of light. What changes here when we return? Photographs alone cannot establish that the site is safe; no clear immediate hazard is visible in these views, and no community intervention has been documented.",
+    "source": "Photographs submitted by their owner; resized for public display.",
+    "privacy": "Broad location only; no exact location, original metadata or private archive identifiers in public record."
+  },
+  {
     "id": "GB-0001",
     "title": "The Hoodies Are Back!",
     "observed_on": "2026-11-29",
